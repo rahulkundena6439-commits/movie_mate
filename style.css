@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #fff;
+  margin: 0;
+}
+
+.login-box {
+  width: 300px;
+  margin: 150px auto;
+  background: #1f1f1f;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.login-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 8px 15px;
+  background: #ff9800;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #1f1f1f;
+}
+
+.movies {
+  padding: 20px;
+}
+
+.movie-card {
+  background: #1e1e1e;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.movie-card input {
+  margin: 5px 0;
+  width: 90%;
+}
+
+.recommend {
+  padding: 20px;
+  background: #1f1f1f;
+}

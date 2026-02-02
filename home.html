@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Mate | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>Welcome to Movie Mate 🎥</h2>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <section class="movies">
+    <h3>Movies</h3>
+
+    <div class="movie-card">
+      <h4>Inception</h4>
+      <p>Genre: Sci-Fi</p>
+      <input type="number" min="1" max="5" placeholder="Rating" id="rate1">
+      <input type="text" placeholder="Review" id="review1">
+      <button onclick="addReview('Inception','Sci-Fi', 'rate1','review1')">Submit</button>
+    </div>
+
+    <div class="movie-card">
+      <h4>Avengers</h4>
+      <p>Genre: Action</p>
+      <input type="number" min="1" max="5" placeholder="Rating" id="rate2">
+      <input type="text" placeholder="Review" id="review2">
+      <button onclick="addReview('Avengers','Action','rate2','review2')">Submit</button>
+    </div>
+
+    <div class="movie-card">
+      <h4>Titanic</h4>
+      <p>Genre: Romance</p>
+      <input type="number" min="1" max="5" placeholder="Rating" id="rate3">
+      <input type="text" placeholder="Review" id="review3">
+      <button onclick="addReview('Titanic','Romance','rate3','review3')">Submit</button>
+    </div>
+  </section>
+
+  <section class="recommend">
+    <h3>🎯 Recommended For You</h3>
+    <p id="recommendation">Rate movies to get recommendations</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
